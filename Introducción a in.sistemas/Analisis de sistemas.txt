@@ -1,0 +1,52 @@
+Ejercicio 1. Restaurante
+
+Nivel básico
+Un restaurante necesita un sistema informático para recibir pedidos, gestionar su preparación y cobrar a los clientes.
+
+Identifica el objetivo, los límites, las entradas, los procesos y las salidas.
+
+RESPUESTA: 
+
+Objetivo ¿ que necesito ?
+
+realizar un sistema informatico optimo que me permita recibir pedidos, gestionar preparación y el cobro de los clientes. 
+
+Limites ¿ hasta donde llega el sistema?
+
+El sistema realiza recepcion, gestión de pedidos y cobro alos clientes por su respetivo consumo
+Que no realiza: preparación de comida, envio de domicilios etc.
+
+Entradas ¿ Datos que necesito ?
+
+Nombre del responsable, Documento de identificación,  Numero de pedido, Nombre de preparación, Valor unitario, Origen
+
+Proceso ¿ que debo de realizar con la información que recibo ?
+
+1. Recepción del pedido
+2. verificar disponibilidad de preparación
+3. Si no hay disponibilidad se le comunica al cliente que no esta disponible
+4. Si esta disponible, se envia a cocina para la preparación. 
+
+
+Salida ¿ resultado que se espera ? 
+
+se genera factura de acuerdo a la preparación y reglas de negocio establecidas. 
+
+
+
+
+Ejercicio 2. Universidad
+
+Nivel intermedio
+Una universidad necesita un sistema que permita a los estudiantes matricular asignaturas, teniendo en cuenta los cupos disponibles y los requisitos académicos.
+
+Identifica los cinco elementos estudiados y contempla qué sucede cuando un estudiante no cumple los requisitos.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Ejercicio 3. Aeropuerto
+
+Nivel avanzado
+Un aeropuerto necesita un sistema para registrar pasajeros, verificar sus reservas, gestionar el equipaje y autorizar el embarque.
+
+Identifica los cinco elementos estudiados, las responsabilidades que quedan fuera del sistema y las condiciones que podrían impedir el embarque.

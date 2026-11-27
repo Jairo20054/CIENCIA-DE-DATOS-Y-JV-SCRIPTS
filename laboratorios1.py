@@ -207,6 +207,7 @@ print(f"solicitudes invalidas: {invalida}")
 print(f"Solicitudes rechazadas: {rechazado}")
 print(f"Solicitudes aprobadas: {aprobado}")
 
+##-----------------------------------------------------------------------------------------------------------------------------------------------
 
 # EJERCICIO: CONTROL DE PARQUEADERO
 
@@ -273,3 +274,36 @@ print(f"Solicitudes aprobadas: {aprobado}")
 #if Lista_Solicitud <= 0
 # retornar return f"es inválida"
 #invalida +=1
+
+#print(f"solicitudes aprobadas: {Aprobada}")
+#print(f"Solicitudes rechazadas: {rechazada}")
+#print(f"solicitudes invalidas: {invalidas}")
+
+Cupos_Solicitud = 15
+Lista_Solicitud = []
+invalida = 0
+rechazada = 0
+aprobada = 0
+
+for i in range(int(input("ingrese la cantidad de su solicitud:"))):
+    numero = int(input("inrese el numero de solicitudes:"))
+    Lista_Solicitud.append(numero)
+
+def función (solicitud, Cupos_Solicitud):
+    if solicitud <= 0:
+        invalida += 1
+        return "invalida", Cupos_Solicitud
+    
+    if solicitud > 0 and solicitud <= Cupos_Solicitud:
+        Cupos_Solicitud -= solicitud
+        aprobada += 1
+        return "aprobada", Cupos_Solicitud
+   
+    if solicitud > Cupos_Solicitud:
+        rechazada += 1
+        return "rechazada", Cupos_Solicitud
+    
+
+print(f"Solicitudes invalidas:", {invalida})
+print(f"Solicitudes rechazadas:", {rechazada})
+print(f"Solicitudes aprobadas:", {aprobada})
