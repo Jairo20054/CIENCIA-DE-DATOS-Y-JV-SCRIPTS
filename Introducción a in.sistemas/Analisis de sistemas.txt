@@ -18,14 +18,16 @@ Que no realiza: preparación de comida, envio de domicilios etc.
 
 Entradas ¿ Datos que necesito ?
 
-Nombre del responsable, Documento de identificación,  Numero de pedido, Nombre de preparación, Valor unitario, Origen
+Nombre del responsable, Documento de identificación, Numero de pedido, Nombre de preparación, Valor unitario, Origen, DESTINO
 
 Proceso ¿ que debo de realizar con la información que recibo ?
 
 1. Recepción del pedido
-2. verificar disponibilidad de preparación
+2. verificar disponibilidad del plato
 3. Si no hay disponibilidad se le comunica al cliente que no esta disponible
 4. Si esta disponible, se envia a cocina para la preparación. 
+5. Seleccionar la receta, luego verificar si los ingredisntes estan disponibles
+6.realizar calculo del producto de acuerdo al valor unitario * 16% del iva
 
 
 Salida ¿ resultado que se espera ? 
@@ -41,6 +43,10 @@ Nivel intermedio
 Una universidad necesita un sistema que permita a los estudiantes matricular asignaturas, teniendo en cuenta los cupos disponibles y los requisitos académicos.
 
 Identifica los cinco elementos estudiados y contempla qué sucede cuando un estudiante no cumple los requisitos.
+
+respuesta:
+
+
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
