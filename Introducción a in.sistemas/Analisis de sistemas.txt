@@ -44,8 +44,15 @@ Una universidad necesita un sistema que permita a los estudiantes matricular asi
 
 Identifica los cinco elementos estudiados y contempla qué sucede cuando un estudiante no cumple los requisitos.
 
-respuesta:
+Respuesta //
 
+Objetivo: Crear un sistema integral que permita a los estudientas matricular sus materias. 
+
+Limites: El sistema realizara asignación de materia, recibir numero de documento, asignaturas, verificación de cupos, requisitos academicos, no realizara entrega de certificaciones. 
+
+Entradas: Numero de cedula del estudiante. cantidad creditos academicos. programa academico. año en curso. nombre del estudiante. 
+
+Proceso: sistema recibe el numero de cedula del estudiante y contraseña, luego muestra los cursos disponibles y sus cupos, 
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
