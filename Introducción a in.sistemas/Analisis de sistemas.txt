@@ -52,7 +52,14 @@ Limites: El sistema realizara asignación de materia, recibir numero de document
 
 Entradas: Numero de cedula del estudiante. cantidad creditos academicos. programa academico. año en curso. nombre del estudiante. 
 
-Proceso: sistema recibe el numero de cedula del estudiante y contraseña, luego muestra los cursos disponibles y sus cupos, 
+Proceso: sistema recibe el numero de cedula del estudiante y contraseña, se verifica que el usuario este registrado en caso de que no sale
+         el mensaje "credenciales incorrectas" en caso de que si puede iniciar sesión, luego muestra los cursos disponibles y sus cupos,
+          Para matricular una asignatura el estudiante debe; estar matriculado, cumplir con el promedio solicitado en cada asignatura,
+          numero de creditos totales es de 14 por estudiantes, al momneto de asignar las asignaturas el sistema sumara las asignaturas hasta llegar a 14 creditos cuando supere ese numero
+          saldra el mensaje "supero el numero de creditos permitidos", luego de este el sistema restara el numero de cupos totales.
+
+Salida: Listado de asignaturas matriculadas por el estudiante, perido a cursar , total de creditos . 
+        
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -63,3 +70,16 @@ Nivel avanzado
 Un aeropuerto necesita un sistema para registrar pasajeros, verificar sus reservas, gestionar el equipaje y autorizar el embarque.
 
 Identifica los cinco elementos estudiados, las responsabilidades que quedan fuera del sistema y las condiciones que podrían impedir el embarque.
+
+RESPUESTA:
+
+Objetivo: crear un sistema integral que permitan de manera unificada a los pasajeros registrar sus vuelos, verificar precios y condiciones
+         climaticas.
+
+Alcance y responsabilidades: El sistema permitira registrar con eso se verificara el equipaje, donde se recibiran datos del usuario nombre, cedula, ciudad de origen, no entra dentro del alcance ningun otro dato como dirección,
+Estado civil.
+
+Entradas: Numero de identificación, nombre completo, ciudad de origen y ciudad destino, peso equipaje, hora de salidad y hora de llegada,
+Valor del vuelo, Clase del vuelo. extra-peso,  
+
+Proceso: primero el sistema recibe la ciudad de origen, ciudaD destino, hora salida y hora de llegada.  
