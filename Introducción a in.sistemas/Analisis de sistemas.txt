@@ -82,4 +82,10 @@ Estado civil.
 Entradas: Numero de identificación, nombre completo, ciudad de origen y ciudad destino, peso equipaje, hora de salidad y hora de llegada,
 Valor del vuelo, Clase del vuelo. extra-peso,  
 
-Proceso: primero el sistema recibe la ciudad de origen, ciudaD destino, hora salida y hora de llegada.  
+Proceso: primero el sistema recibe el numero de cedula del documento para el registro, 
+         luego de eso recibe la ciudad de origen y la ciudad destino, tambien la hora de salida y hora llegada a ciudad origen, 
+         , luego el sistema solicita el peso del equipaje por lo que el area administrativa realiza el pesaje, si el peso cumple con lo
+         establecido no se cbora recargo, de lo contrario se cobra un precio extra. 
+
+Salida: Como salida queda la factura con el valor a pagar por el vuelo, la autorización de abordaje con la información del vuelo,
+        ciudad destino y origen, hora salida y llegada. 

@@ -1,0 +1,63 @@
+Nivel básicoEjercicio 1. Facturación de electricidad
+Una empresa necesita calcular el valor de la factura eléctrica de un cliente. Cada kWh tiene un precio de 850 pesos.
+
+Diseña un pseudocódigo que reciba el consumo eléctrico, calcule el valor total y muestre el resultado.
+
+Realiza una prueba de escritorio con un consumo de 150 kWh.
+
+// respuesta: 
+
+Objetivo: realizar un calculador/ medidor de kwh que permita dar a conocer el consumo real mensual. 
+
+Limite y responsabilidades: Este calculador recibira los datos de; consumo electrico, datos del clienete, Nombre, CC, dirección de vivienda. 
+
+Entradas: Numero de consumo, nombre del cliente y cedula del cliente, Precio_kwh
+
+
+
+INICIO
+
+    mostrar "Ingrese cantidad de consumo"
+    Leer Cantidad_consumo,
+
+    Mostrar " Ingrese Nombre Completo"
+    Leer Nombres,
+
+    Mostrar "Ingrese Numero de documento"
+    Leer Documento_Identidad, 
+
+    Si Cantidad_Consumo < 0 or Cantidad_Consumo = IsNan
+        
+        Mostrar "Ingrese un numero mayor a 0" 
+
+    Si Nombre = "" 
+    
+        Mostrar "Ingresar nombre completo" 
+
+       
+    Si  Documento_Identidad = 0 
+    
+        Mostrar "Ingresar un numero mayor a 0"
+
+    Valor_total = Cantidad_Consumo * Precio_kwh
+
+    'Estimado ${Nombre}, ${Documento_Identidad} el consumo de este mes es de ${Valor_total}'
+
+FIN
+
+
+Nivel intermedioEjercicio 2. Control de calidad industrial
+Una empresa fabrica productos que deben pesar entre 490 y 510 gramos, incluyendo ambos límites.
+
+El sistema debe recibir el peso de un producto y determinar si está aprobado, rechazado o si el peso ingresado es inválido.
+
+Construye el pseudocódigo y realiza pruebas de escritorio con los valores 480, 490, 500, 510, 520 y -10 gramos.
+
+Nivel avanzadoEjercicio 3. Gestión de un centro de datos
+Un centro de datos necesita revisar la temperatura de seis servidores.
+
+Si un servidor supera los 75 °C, debe generar una alerta. Si supera los 90 °C, debe generar una alerta crítica en lugar de la alerta normal.
+
+El sistema debe mostrar cuántos servidores se encuentran en estado normal, cuántos en alerta y cuántos en alerta crítica.
+
+Diseña el pseudocódigo y realiza una prueba de escritorio con las temperaturas: 60, 80, 95, 70, 90 y 100 °C.
