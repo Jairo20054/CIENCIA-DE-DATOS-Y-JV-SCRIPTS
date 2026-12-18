@@ -53,6 +53,10 @@ El sistema debe recibir el peso de un producto y determinar si está aprobado, r
 
 Construye el pseudocódigo y realiza pruebas de escritorio con los valores 480, 490, 500, 510, 520 y -10 gramos.
 
+//Respuesta: 
+
+Objetivo: 
+
 Nivel avanzadoEjercicio 3. Gestión de un centro de datos
 Un centro de datos necesita revisar la temperatura de seis servidores.
 
